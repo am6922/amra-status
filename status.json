@@ -1,33 +1,33 @@
 {
- "checkedAt": "2026-12-15T07:43:39.482Z",
+ "checkedAt": "2026-12-16T03:13:33.246Z",
  "services": [
   {
    "id": "website",
    "name": "amra.consulting website",
    "ok": true,
    "code": 200,
-   "ms": 406
+   "ms": 378
   },
   {
    "id": "app",
    "name": "CRM app (app.amra.consulting)",
    "ok": true,
    "code": 200,
-   "ms": 1163
+   "ms": 453
   },
   {
    "id": "chat",
    "name": "Website chat & forms",
    "ok": true,
    "code": 200,
-   "ms": 782
+   "ms": 263
   },
   {
    "id": "booking",
    "name": "Booking pages",
    "ok": true,
    "code": 200,
-   "ms": 1015
+   "ms": 529
   }
  ]
 }
