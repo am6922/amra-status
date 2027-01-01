@@ -1,12 +1,12 @@
 {
- "checkedAt": "2027-01-01T18:07:08.699Z",
+ "checkedAt": "2027-01-01T23:30:40.699Z",
  "services": [
   {
    "id": "website",
    "name": "amra.consulting website",
    "ok": false,
    "code": 0,
-   "ms": 10493,
+   "ms": 10494,
    "error": "fetch failed"
   },
   {
@@ -22,7 +22,7 @@
    "name": "Website chat & forms",
    "ok": false,
    "code": 0,
-   "ms": 10492,
+   "ms": 10491,
    "error": "fetch failed"
   },
   {
